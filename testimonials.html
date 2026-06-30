@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Testimonials | Maroun Performance Rehab</title>
+<meta name="description" content="Real stories of transformation and success from Maroun Performance Rehab clients — and a place to share your own.">
+<link rel="icon" href="https://static-assets.strikinglycdn.com/images/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Limelight&family=Bungee&family=Raleway:wght@300;400;600;700&family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="brand">
+      <img src="https://custom-images.strikinglycdn.com/res/hrscywv4p/image/upload/c_limit,fl_lossy,h_300,w_300,f_auto,q_auto/24346694/954200_201453.png" alt="Maroun Performance Rehab logo">
+      <span class="brand-text">MAROUN<br>PERFORMANCE REHAB</span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+      <li><a href="index.html" data-page="index.html">Home</a></li>
+      <li><a href="movement-system.html" data-page="movement-system.html">Movement System</a></li>
+      <li><a href="testimonials.html" data-page="testimonials.html" class="active">Testimonials</a></li>
+      <li><a href="programs.html" data-page="programs.html">Programs</a></li>
+      <li><a href="contact.html" data-page="contact.html">Contact</a></li>
+      <li class="nav-cta"><a href="contact.html#booking" class="btn btn-primary btn-sm">Book a Session</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero hero-sub">
+  <div class="hero-media">
+    <iframe src="https://player.vimeo.com/video/1177237510?background=1&amp;autoplay=1&amp;mute=1&amp;loop=1&amp;badge=0&amp;title=0" allow="autoplay" frameborder="0" title="Background video"></iframe>
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="container hero-content">
+    <span class="hero-eyebrow">Client Stories</span>
+    <h1 style="font-size:clamp(2rem,4.6vw,3.1rem);">Hear From Our Clients</h1>
+    <p class="lede">Real stories of transformation and success — from people who've worked through pain, rebuilt mobility, and trained with purpose.</p>
+  </div>
+</header>
+
+<section class="bg-white">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-eyebrow">Success Stories &amp; Client Feedback</span>
+      <h2>Read what our clients have to say</h2>
+      <p>Real-life experiences from people who've made this journey with us.</p>
+    </div>
+
+    <div class="grid grid-3" id="testimonials-grid" data-has-default="false">
+      <div class="empty-state" id="testimonials-empty">
+        <i class="fa-regular fa-comments"></i>
+        <strong>No testimonials posted yet.</strong>
+        <p style="margin:10px 0 0;">Be the first to share your experience with Maroun Performance Rehab.</p>
+      </div>
+    </div>
+
+    <div class="add-testimonial-cta reveal">
+      <p>Worked with Maroun? Tell future clients about your experience — it only takes a minute.</p>
+      <button id="show-testimonial-form" class="btn btn-primary" aria-expanded="false">
+        <i class="fa-solid fa-plus"></i> Add Your Testimonial
+      </button>
+    </div>
+
+    <form id="add-testimonial-form" novalidate>
+      <h3>Share your story</h3>
+      <p class="hint">Your testimonial will appear above immediately. You can remove it any time with the × button on the card.</p>
+
+      <div class="form-row">
+        <div class="field">
+          <label for="testimonialName">Your name</label>
+          <input type="text" id="testimonialName" name="testimonialName" placeholder="e.g. Jane W." required>
+        </div>
+        <div class="field">
+          <label for="testimonialRole">Role / context <span style="font-weight:400;color:var(--body-text);">(optional)</span></label>
+          <input type="text" id="testimonialRole" name="testimonialRole" placeholder="e.g. BJJ athlete, client since 2024">
+        </div>
+      </div>
+
+      <div class="field" style="margin-bottom:18px;">
+        <label>Your rating</label>
+        <div class="star-picker" id="star-picker" role="radiogroup" aria-label="Star rating">
+          <i class="fa-solid fa-star" role="radio" aria-label="1 star"></i>
+          <i class="fa-solid fa-star" role="radio" aria-label="2 stars"></i>
+          <i class="fa-solid fa-star" role="radio" aria-label="3 stars"></i>
+          <i class="fa-solid fa-star" role="radio" aria-label="4 stars"></i>
+          <i class="fa-solid fa-star" role="radio" aria-label="5 stars"></i>
+        </div>
+        <input type="hidden" id="testimonial-rating" name="testimonialRating">
+      </div>
+
+      <div class="field" style="margin-bottom:8px;">
+        <label for="testimonialMessage">Your testimonial</label>
+        <textarea id="testimonialMessage" name="testimonialMessage" rows="4" placeholder="What changed for you after training with Maroun?" required></textarea>
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" class="btn btn-primary">Post Testimonial</button>
+        <button type="button" id="cancel-testimonial-form" class="btn btn-ghost">Cancel</button>
+      </div>
+      <p class="form-msg" id="testimonial-form-msg"></p>
+    </form>
+
+    <div class="local-note reveal">
+      <i class="fa-solid fa-circle-info"></i>
+      <span>Testimonials submitted here are saved on this device/browser using local storage, so you'll see them on your next visit too. To collect and display testimonials from every visitor site-wide, this form would need to connect to a small backend or form service — happy to help set that up later.</span>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="https://custom-images.strikinglycdn.com/res/hrscywv4p/image/upload/c_limit,fl_lossy,h_300,w_300,f_auto,q_auto/24346694/954200_201453.png" alt="Logo">
+          <span>Maroun Performance Rehab</span>
+        </div>
+        <p>Bridging the gap between rehab recovery and peak performance — helping people of all ages move pain-free and unlock their true physical potential.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="movement-system.html">Movement System</a></li>
+          <li><a href="testimonials.html">Testimonials</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="footer-contact">
+          <li><i class="fa-solid fa-phone"></i> <a href="tel:+254790155897">0790 155 897</a></li>
+          <li><i class="fa-solid fa-envelope"></i> <a href="mailto:marounrehab@gmail.com">marounrehab@gmail.com</a></li>
+          <li><i class="fa-solid fa-location-dot"></i> Runda, Nairobi</li>
+          <li><i class="fa-solid fa-clock"></i> Mon–Sat, 9:00 AM–5:00 PM</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="footer-year"></span> Maroun Performance Rehab. All rights reserved.</span>
+      <span>Site by Maroun Performance Rehab</span>
+    </div>
+  </div>
+</footer>
+
+<div class="floating-contact">
+  <a href="https://wa.me/254790155897" class="whatsapp" title="WhatsApp" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i></a>
+  <a href="tel:+254790155897" title="Call us"><i class="fa-solid fa-phone"></i></a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
